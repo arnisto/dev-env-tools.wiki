@@ -1,5 +1,8 @@
 # Exemple :
 ### Use the DevVisibility component to display Google Login Button on development env but not in Production mode.
+`<DevVisibility allowedViews={['all']} allowedEnvs={['development']}>
+  <GoogleLoginButton />
+</DevVisibility>`
 ## Development view
 <img width="516" height="540" alt="signin dev" src="https://github.com/user-attachments/assets/cc6e5fce-a381-49e8-8de6-ab8bc005f718" />
 
